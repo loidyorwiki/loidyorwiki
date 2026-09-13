@@ -1,0 +1,197 @@
+*{
+    font-family: 'Pretendard';
+}
+
+/* 표 설정 */
+.td{
+    text-align: start;
+}
+table,th,td,tr{
+    border: 1px solid black;
+    text-align: center;
+}
+
+/* 아코디언 설정 */
+.accordion,
+.accordion-item {
+    border: none;
+}
+
+.accordion-button,
+.accordion-body {
+    background-color: white;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: white;
+    color: black;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.accordion-button,
+.accordion-button:not(.collapsed) {
+    border-bottom: 1px solid #dee2e6;
+}
+
+/* a태그 설정 */
+
+a {
+    text-decoration: none;
+}
+
+/* 목차 부분 고정 */
+
+.col-3{
+    position: sticky;
+    top: 80px;
+    align-self: flex-start; 
+}
+
+.fn {
+      font-size: 0.7em;
+      vertical-align: super;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+/* 특정 색상 지정 */
+.pink{
+    color: #d63384;
+}
+.border-pink{
+    border-color: #d63384 !important;
+}
+.background-pink{
+    background-color: #d63384;
+}
+
+/* 사진 표 속성 */
+table{
+    border:none;
+    border-collapse: collapse;
+}
+
+/* 목차 스크롤 */
+.layout-row {
+    align-items: flex-start;
+}
+
+.col-3 {
+    position: sticky;
+    top: 80px;
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+}
+
+/* js 버튼 설정 */
+.stamp button{
+    background:none; border:none;
+    cursor:pointer; padding:0;
+  }
+
+.clearBtn button{
+    background-color: #d63384;
+}
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+}
+.a{ 
+    font-weight: 600;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    height: 260px;
+    overflow: hidden;   /* footer가 카드 밖으로 안 나가게 */
+}
+
+.card-body{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-footer{
+    border-top: 0;
+    background-color: #f8f9fa;
+}
+
+.btn.background-pink:hover,
+.btn.background-pink:focus,
+.btn.background-pink:active,
+.btn.background-pink.active {
+    background-color: #b91467 !important;
+    border-color: #d63384 !important;
+    color: #fff !important;
+    box-shadow: none;
+}
+
+/* 폰트 불러오기 */
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-display: swap;
+}
