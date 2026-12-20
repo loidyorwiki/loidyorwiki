@@ -14,6 +14,7 @@ const selected = { coupling: new Set(), format: new Set(), platform: new Set(), 
 
 // 검색 기능
 let searchQuery = ''; 
+let sortOrder = 'default'; // 'default'(등록순) | 'latest'(최신순)
 
 
 // 각 카테고리별 전체 태그 목록 자동 추출
@@ -97,6 +98,24 @@ function matches(work){
   });
 }
 
+//최신순 정렬
+function parseDate(str){
+  if(!str) return 0;
+  // "2024.01.15" 같은 점 표기도 인식하도록 변환
+  const t = new Date(str.replace(/\./g, '-')).getTime();
+  return isNaN(t) ? 0 : t;
+}
+
+function sortWorks(list){
+  const arr = [...list];
+  if(sortOrder === 'latest'){
+    arr.sort((a, b) => parseDate(b.date) - parseDate(a.date));
+  } else {
+    arr.sort((a, b) => a._order - b._order);
+  }
+  return arr;
+}
+
 function render(){
   // 상단 선택된 태그(도장) 표시
   const bar = document.getElementById('activeBar');
@@ -120,7 +139,7 @@ function render(){
 
   // 카드 그리드
   const grid = document.getElementById('grid');
-  const filtered = WORKS.filter(matches);
+  const filtered = sortWorks(WORKS.filter(matches));
   grid.innerHTML = '';
   if(filtered.length === 0){
     grid.innerHTML = `<div class="empty-state my-5"><span class="stamp-mark">해당 서랍이 비어 있습니다</span><br>다른 태그 조합을 선택해 보세요.</div>`;
@@ -159,7 +178,7 @@ function render(){
 fetch('data.json')
   .then(res => res.json())
   .then(json => {
-    WORKS = json;
+    WORKS = json.map((w, i) => ({ ...w, _order: i }));
     buildFilterPanel();
     render();
   })
@@ -172,5 +191,9 @@ fetch('data.json')
   // 검색
   document.getElementById('searchInput').addEventListener('input', (e)=>{
   searchQuery = e.target.value.trim().toLowerCase();
+  render();
+});
+document.getElementById('sortSelect').addEventListener('change', (e)=>{
+  sortOrder = e.target.value;
   render();
 });

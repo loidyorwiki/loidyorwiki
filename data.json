@@ -10,17 +10,6 @@
     "age":"전체 이용가",
     "writer":"광인"
   },
-      {
-  "title": "임무 수행하는 황혼가시",
-  "coupling": ["황혼가시"],
-  "format": "간단한 만화",
-  "platform": "트위터",
-  "date": "2026.02.19",
-  "coin":"무료",
-  "url":"https://x.com/chachya12/status/2024160287239393413?s=20",
-  "age":"전체 이용가",
-  "writer":"차챠"
-},
     {
   "title": "Too much love will kill you",
   "coupling": ["로이가시"],
@@ -32,6 +21,17 @@
   "age":"전체 이용가",
   "writer":"녹차맛별사탕"
 },
+  {
+    "title": "Stay With Me",
+    "coupling": ["황혼가시"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2025.01.11",
+    "coin": "무료",
+    "url": "https://www.postype.com/@guns-n-roses/post/18297736",
+    "age": "성인",
+    "writer": "보"
+  },
       {
   "title": "로이요르황혼",
   "coupling": ["로이요르","황혼요르"],
@@ -109,17 +109,6 @@
   "url":"https://x.com/saengyang19129/status/2071248252251590806",
   "age":"전체 이용가",
   "writer":"생양"
-},
-    {
-  "title": "황혼을 걱정하는 가시공주",
-  "coupling": ["황혼가시"],
-  "format": "간단한 만화",
-  "platform": "트위터",
-  "date": "2026.06.27",
-  "coin":"무료",
-  "url":"https://x.com/paper_28/status/2070528505222406526?s=20",
-  "age":"전체 이용가",
-  "writer":"종이"
 },
     {
   "title": "로이요르 ㅁㄹㅇ",
@@ -221,13 +210,13 @@
   "writer":"아직"
 },
     {
-  "title": "포저 부인의 은밀한 강습 시간",
+  "title": "[갈레요르] 포저 부인의 은밀한 강습 시간",
   "coupling": ["갈레요르"],
   "format": "만화",
   "platform": "포스타입",
-  "date": "2026.07.25",
+  "date": "2026.09.14",
   "coin":"무료",
-  "url":"https://posty.pe/pa7v6ehc",
+  "url":"https://posty.pe/phhqignc",
   "age":"성인",
   "writer":"광인"
 },
@@ -269,9 +258,9 @@
   "coupling": ["로이드맨x요르티시아"],
   "format": "만화",
   "platform": "포스타입",
-  "date": "2026.07.25",
+  "date": "2026.10.28",
   "coin":"무료",
-  "url":"https://posty.pe/pysb9dhc",
+  "url":"https://www.postype.com/@chachya12-spf/post/23222732",
   "age":"전체 이용가",
   "writer":"차챠"
 },
@@ -450,5 +439,456 @@
   "url":"https://posty.pe/ps7a9d9ac",
   "age":"성인",
   "writer":"보"
-}
+},
+ {
+    "title": "404: Not Found",
+    "coupling": ["로이요르", "황혼요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.06.08",
+    "coin": "무료",
+    "url": "https://posty.pe/pidcba3c",
+    "age": "전체 이용가",
+    "writer": "ㅅ"
+  },
+  {
+    "title": "기꺼이 속이고 당연히 믿는 이야기",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.10.05",
+    "coin": "무료",
+    "url": "https://posty.pe/pj27kqxc",
+    "age": "전체 이용가",
+    "writer": "폴라"
+  },
+  {
+    "title": "로이요르 가족의 재시작",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.05.12",
+    "coin": "무료",
+    "url": "https://posty.pe/pee5mm0c",
+    "age": "전체 이용가",
+    "writer": "라에"
+  },
+  {
+    "title": "[로이요르] 어른은 사랑이 없어도 할 수 있어 上",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.06.27",
+    "coin": "무료",
+    "url": "https://posty.pe/p22ou7dc",
+    "age": "성인",
+    "writer": "키씨"
+  },
+  {
+    "title": "Origin of love",
+    "coupling": ["로이요르","황혼요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.08.19",
+    "coin": "무료",
+    "url": "https://posty.pe/poki4tlc",
+    "age": "성인",
+    "writer": "Juno"
+  },
+  {
+    "title": "[스파이패밀리] 아냐재우는이야기",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.04.26",
+    "coin": "무료",
+    "url": "https://posty.pe/pjlx7dkc",
+    "age": "전체 이용가",
+    "writer": "지진훈"
+  },
+   {
+    "title": "로이요르 럭키스케베",
+    "coupling": ["로이요르"],
+    "format": "만화",
+    "platform": "포스타입",
+    "date": "2022.07.04",
+    "coin": "무료",
+    "url": "https://www.postype.com/@llhlll/post/12668120",
+    "age": "전체 이용가",
+    "writer": "랄라휼랄라"
+  },
+  {
+    "title": "[로이요르] 고맙다는 인사는 프랭키와 베키 양에게",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2024.12.24",
+    "coin": "부분유료",
+    "url": "https://www.postype.com/@fl4wl3ss/post/18290993",
+    "age": "성인",
+    "writer": "유지"
+  },
+  {
+    "title": "[로이요르] 꾸금계에 올린 꾸금 연성들 백업",
+    "coupling": ["로이요르","롤랜요르"],
+    "format": "백업",
+    "platform": "포스타입",
+    "date": "2025.04.04",
+    "coin": "무료",
+    "url": "https://www.postype.com/@siro666b/post/19164748",
+    "age": "성인",
+    "writer": "SIRO"
+  },
+  {
+    "title": "2024.04~2024.06",
+    "coupling": ["로이요르","기타AU"],
+    "format": "백업",
+    "platform": "포스타입",
+    "date": "2024.04.05",
+    "coin": "무료",
+    "url": "https://www.postype.com/@chachya12-spf/post/16573797",
+    "age": "전체 이용가",
+    "writer": "차챠"
+  },
+  {
+    "title": "[스파패/로이요르] 호칭변화 좋아하시나요",
+    "coupling": ["로이요르"],
+    "format": "간단한 만화",
+    "platform": "포스타입",
+    "date": "2025.09.07",
+    "coin": "무료",
+    "url": "https://www.postype.com/@anuanu/post/20387507",
+    "age": "전체 이용가",
+    "writer": "아누"
+  },
+  {
+    "title": "로이드 기억상실 만화",
+    "coupling": ["로이요르","로이가시"],
+    "format": "만화",
+    "platform": "포스타입",
+    "date": "2025.07.31",
+    "coin": "무료",
+    "url": "https://www.postype.com/@a-many-cherry/post/20071356",
+    "age": "전체 이용가",
+    "writer": "왁온"
+  },
+  {
+    "title": "로욜 서로 몸이 바뀐 만화",
+    "coupling": ["로이요르"],
+    "format": "만화",
+    "platform": "포스타입",
+    "date": "2025.11.28",
+    "coin": "무료",
+    "url": "https://www.postype.com/@a-many-cherry/post/20989465",
+    "age": "전체 이용가",
+    "writer": "왁온"
+  },
+  {
+    "title": "In too deep",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.09.06",
+    "coin": "무료",
+    "url": "https://www.postype.com/@vrotherhood/post/12992307",
+    "age": "성인",
+    "writer": "Juno"
+  },
+  {
+    "title": "[로이요르] 굿바이, 포저",
+    "coupling": ["로이요르"],
+    "format": "만화",
+    "platform": "포스타입",
+    "date": "2025.06.29",
+    "coin": "무료",
+    "url": "https://www.postype.com/@dais-yy00/post/19801903",
+    "age": "성인",
+    "writer": "초록"
+  },
+  {
+    "title": "[로이요르] -2",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.06.14",
+    "coin": "무료",
+    "url": "https://www.postype.com/@fhdldyfmgkwk/post/12558249",
+    "age": "성인",
+    "writer": "104"
+  },
+  {
+    "title": "로이요르",
+    "coupling": ["로이요르"],
+    "format": "만화",
+    "platform": "포스타입",
+    "date": "2025.02.19",
+    "coin": "유료",
+    "url": "https://www.postype.com/@siro666b/post/18803794",
+    "age": "성인",
+    "writer": "SIRO"
+  },
+  {
+    "title": "[로이요르] '보통'을 위해서 필요한 게 있는데요.",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2024.12.21",
+    "coin": "유료",
+    "url": "https://www.postype.com/@fl4wl3ss/post/18266080",
+    "age": "성인",
+    "writer": "유지"
+  },
+  {
+    "title": "2023.07~2023.12",
+    "coupling": ["로이요르","롤랜요르","이든칼리지AU","황혼기타부캐x요르","기타AU"],
+    "format": "백업",
+    "platform": "포스타입",
+    "date": "2023.11.26",
+    "coin": "무료",
+    "url": "https://www.postype.com/@chachya12-spf/post/15725177",
+    "age": "전체 이용가",
+    "writer": "차챠"
+  },
+  {
+    "title": "~220531",
+    "coupling": ["로이요르","기타AU"],
+    "format": "백업",
+    "platform": "포스타입",
+    "date": "2022.05.31",
+    "coin": "무료",
+    "url": "https://www.postype.com/@gerfor/post/12477418",
+    "age": "전체 이용가",
+    "writer": "저포"
+  },
+  {
+    "title": "[로이요르]日常(일상)",
+    "coupling": ["로이요르"],
+    "format": "만화",
+    "platform": "포스타입",
+    "date": "2026.01.11",
+    "coin": "무료",
+    "url": "https://www.postype.com/@dramatically/post/21327568",
+    "age": "전체 이용가",
+    "writer": "녹별"
+  },
+  {
+    "title": "Once Upon a Dream",
+    "coupling": ["로이요르", "황혼요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2025.03.21",
+    "coin": "무료",
+    "url": "https://www.postype.com/@guns-n-roses/post/18084492",
+    "age": "전체 이용가",
+    "writer": "보"
+  },
+  {
+    "title": "[로이요르|사진은 온전한 실물을 담을 수 없다]",
+    "coupling": ["롤랜요르"],
+    "format": "만화",
+    "platform": "포스타입",
+    "date": "2026.01.05",
+    "coin": "무료",
+    "url": "https://www.postype.com/@dramatically/post/21277375",
+    "age": "전체 이용가",
+    "writer": "녹별"
+  },
+  {
+    "title": "2023.01~2023.06",
+    "coupling": ["로이요르","기타AU"],
+    "format": "백업",
+    "platform": "포스타입",
+    "date": "2023.11.26",
+    "coin": "무료",
+    "url": "https://www.postype.com/@chachya12-spf/post/15725137",
+    "age": "전체 이용가",
+    "writer": "차챠"
+  },
+  {
+    "title": "스파이패밀리 백업 01",
+    "coupling": ["로이요르"],
+    "format": "백업",
+    "platform": "포스타입",
+    "date": "2026.01.31",
+    "coin": "무료",
+    "url": "https://www.postype.com/@matcha-bta/post/21511325",
+    "age": "전체 이용가",
+    "writer": "한정판요정"
+  },
+  {
+    "title": "[로이요르] 타겟은 황혼",
+    "coupling": ["황혼가시"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.11.20",
+    "coin": "무료",
+    "url": "https://www.postype.com/@dawnofthespring/post/13443517",
+    "age": "전체 이용가",
+    "writer": "다야"
+  },
+  {
+    "title": "[로이요르] -1",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.06.14",
+    "coin": "무료",
+    "url": "https://www.postype.com/@fhdldyfmgkwk/post/12558166",
+    "age": "성인",
+    "writer": "104"
+  },
+    {
+    "title": "2022.04~2022.06",
+    "coupling": ["로이요르","로버요르","이든칼리지AU"],
+    "format": "백업",
+    "platform": "포스타입",
+    "date": "2023.11.26",
+    "coin": "무료",
+    "url": "https://www.postype.com/@chachya12-spf/post/15724494",
+    "age": "전체 이용가",
+    "writer": "차챠"
+  },
+    {
+    "title": "로이요르(?) / 의심 (4/5)",
+    "coupling": ["로이요르"],
+    "format": "만화",
+    "platform": "트위터",
+    "date": "2022.07.12",
+    "coin": "무료",
+    "url": "https://x.com/ieru96/status/1546854760786972672?s=20",
+    "age": "전체 이용가",
+    "writer": "이루"
+  },
+    {
+    "title": "요르의 뽀뽀를 받은 로이드",
+    "coupling": ["로이요르"],
+    "format": "만화",
+    "platform": "트위터",
+    "date": "2022.05.01",
+    "coin": "무료",
+    "url": "https://x.com/Mulsu_ww/status/1520446921239719936?s=20",
+    "age": "전체 이용가",
+    "writer": "물수"
+  },
+    {
+    "title": "꽃을 사고싶었던 이유",
+    "coupling": ["로이요르"],
+    "format": "만화",
+    "platform": "트위터",
+    "date": "2026.01.18",
+    "coin": "무료",
+    "url": "https://x.com/0905yett/status/2012771151483736108?s=20",
+    "age": "전체 이용가",
+    "writer": "아직"
+  },
+    {
+    "title": "롤랜요르",
+    "coupling": ["롤랜요르"],
+    "format": "간단한 만화",
+    "platform": "트위터",
+    "date": "2023.08.17",
+    "coin": "무료",
+    "url": "https://x.com/wak_on_spy/status/1691835192712085708?s=20",
+    "age": "전체 이용가",
+    "writer": "왁온"
+  },
+    {
+    "title": "에로스와 프시케 신화 첫만남으로 로이요르",
+    "coupling": ["롤랜요르","참모요르","로이요르"],
+    "format": "간단한 만화",
+    "platform": "트위터",
+    "date": "2023.04.23",
+    "coin": "무료",
+    "url": "https://x.com/wak_on_spy/status/1649823816888233984?s=20",
+    "age": "전체 이용가",
+    "writer": "왁온"
+  },
+  {
+    "title": "로이요르 짤막한 썰 모음",
+    "coupling": ["로이요르"],
+    "format": "백업",
+    "platform": "포스타입",
+    "date": "2022.08.19",
+    "coin": "무료",
+    "url": "https://www.postype.com/@fhdldyfmgkwk/post/12940472",
+    "age": "성인",
+    "writer": "104"
+  },
+  {
+    "title": "[스파이패밀리] 로이드는 요르에게 반했는가",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.04.27",
+    "coin": "무료",
+    "url": "https://www.postype.com/@sugohaseyo11711/post/12285920",
+    "age": "전체 이용가",
+    "writer": "지진훈"
+  },
+  {
+    "title": "로이요르 종이꽃에서 향기가 나기 시작한 날",
+    "coupling": ["로이요르", "황혼요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2022.05.04",
+    "coin": "무료",
+    "url": "https://www.postype.com/@rayarel/post/12327971",
+    "age": "성인",
+    "writer": "라에"
+  },
+  {
+    "title": "하트의 행방 上/中/下",
+    "coupling": ["로이요르", "황혼요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2024.02.13",
+    "coin": "무료",
+    "url": "https://posty.pe/psc28ae7c",
+    "age": "전체 이용가",
+    "writer": "폴라"
+  },
+  {
+    "title": "[로이요르] 황혼과 밤",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2023.12.25",
+    "coin": "무료",
+    "url": "https://www.postype.com/@nineb9/post/15886266",
+    "age": "성인",
+    "writer": "납"
+  },
+  {
+    "title": "Next of Kin",
+    "coupling": ["로이요르"],
+    "format": "글",
+    "platform": "포스타입",
+    "date": "2026.04.11",
+    "coin": "무료",
+    "url": "https://www.postype.com/@guns-n-roses/post/20511869",
+    "age": "전체 이용가",
+    "writer": "보"
+  },
+  {
+    "title": "[로이요르] 황혼의 실패",
+    "coupling": ["로이요르"],
+    "format": "만화",
+    "platform": "포스타입",
+    "date": "2023.08.12",
+    "coin": "무료",
+    "url": "https://www.postype.com/@dais-yy00/post/15095078",
+    "age": "전체 이용가",
+    "writer": "초록"
+  },
+    {
+    "title": "[로이요르] 연속취중고백",
+    "coupling": ["로이요르"],
+    "format": "만화",
+    "platform": "포스타입",
+    "date": "2026.11.03",
+    "coin": "무료",
+    "url": "https://www.postype.com/@mad-cmcm/post/23541131",
+    "age": "전체 이용가",
+    "writer": "초록"
+  }
 ]
